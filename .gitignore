@@ -9,3 +9,4 @@ db/
 dist/
 build/
 *.egg-info/
+.pubenv/
